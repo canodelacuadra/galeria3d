@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene >
+  <a-assets>
+    <img id="greco1" src="./assets/imagenes/greco.jpg">
+        <img id="greco2" src="./assets/imagenes/greco2.jpg">
+            <img id="greco3" src="./assets/imagenes/greco3.jpg">
+               <a-asset-item id="chica" src="./assets/modelos3d/chica.glb"></a-asset-item>
+           
+  </a-assets>
+   <a-light type="ambient" color="orange"></a-light>
+     <!-- suelo -->
+      <a-plane position="0 0 0" rotation="-90 0 0" width="10" height="10" color="#7BC8A4"></a-plane>
+      <!-- fondo -->
+      <a-plane position="0 3.5 -4" rotation="0 0 0" width="10" height="7" color="red"></a-plane>
+        <!-- izquierfo -->
+       <a-plane position="-5 3.5 0" rotation="0 90 0" width="10" height="7" color="orange"></a-plane>
+       <!-- derecja -->
+       <a-plane position="5 3.5 0" rotation="0 -90 0" width="10" height="7" color="maroon"></a-plane>
+        <!-- techo -->
+       <a-plane position="0 7 0" rotation="90 0 0" width="10" height="10" color="yellow"></a-plane>
+       <a-light type="point" position="0 3 0" color="bisque"></a-light>
+      <a-sky color="purple"></a-sky>
+
+        <a-image src="#greco1" position="0 3.5 -3.9" width=" 8" height="5" ></a-image>
+         <a-image src="#greco2" position="-4.9 3.5 1" rotation="0 90 0" width=" 7" height="5" ></a-image>
+          <a-image src="#greco3" position="4.9 3.6 1" rotation="0 -90 0" width=" 7" height="5" ></a-image>
+
+
+            <!-- cursosr  para que funcione el sonido-->
+        <a-entity camera look-controls wasd-controls position="0 1.6 4">
+           <a-gltf-model scale="0.5 0.5 0.5 " position="0 -1 -2" src="#chica"></a-gltf-model>
+    
+            <a-entity cursor="rayOrigin: mouse" position="0 0 -1">
+              
+            </a-entity>
+        </a-entity>
+       
+    </a-scene>
+ 
+  
+</body>
+</html>
